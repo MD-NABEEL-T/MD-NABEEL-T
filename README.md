@@ -1,20 +1,16 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:022c1a,50:065f46,100:22c55e&height=220&section=header&text=MOHAMMED%20NABEEL%20T&fontSize=50&fontColor=ffffff&fontAlignY=38&fontAlign=38&desc=Full-Stack%20Developer%20%7C%20CSE%20Student%20%7C%20Public%20Speaker&descAlignY=60&descAlign=38&descSize=15&animation=fadeIn&reversal=false" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:022c1a,50:065f46,100:22c55e&height=220&section=header&text=MOHAMMED%20NABEEL%20T&fontSize=50&fontColor=ffffff&fontAlignY=38&fontAlign=38&desc=Full-Stack%20Developer%20%7C%20CSE%20Student%20%7C%20Public%20Speaker&descAlignY=60&descAlign=38&descSize=15&animation=fadeIn&reversal=false" width="100%"/>
 
 </div>
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=18&duration=2600&pause=800&color=22C55E&center=true&vCenter=true&width=700&lines=⚡+Full-Stack+Developer+%7C+MERN+%7C+Firebase+%7C+Java;🏆+Top+65+%40+DevsHouse'25+—+5000%2B+teams+(VIT+Chennai);🥇+Top+25+%40+IDC+Nexus'26+—+FeedChain+in+24+hours;🚀+2+live+production+apps+%7C+15%2B+paying+users;☕+Daily+DSA+grind+%7C+A2Z+%2B+LeetCode+100)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=16&duration=2600&pause=800&color=22C55E&center=true&vCenter=true&width=435&lines=⚡+Full-Stack+Developer+%7C+MERN+%7C+Firebase+%7C+Java;🏆+Top+65+%40+DevsHouse'25+—+5000%2B+teams;🥇+Top+25+%40+IDC+Nexus'26+—+FeedChain+in+24hrs;🚀+2+live+production+apps+%7C+15%2B+paying+users;☕+Daily+DSA+grind+%7C+A2Z+%2B+LeetCode+100)](https://git.io/typing-svg)
 
 </div>
 
 ---
-
-<table>
-<tr>
-<td width="54%" valign="top">
 
 ## 🧠 Who Am I?
 
@@ -46,27 +42,15 @@ const nabeel = {
 };
 ```
 
-</td>
-<td width="46%" valign="top" align="center">
+<div align="center">
+<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="100%" style="max-width:450px" alt="coding" />
 
-<br/>
-
-<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="310" alt="coding" />
-
-<br/>
 <sub><b>555 contributions · 49+ repos · always shipping</b></sub>
-
-</td>
-</tr>
-</table>
+</div>
 
 ---
 
 ## 🚀 Featured Projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
 
 ### 🌊 Azhkadalil Oru Payanam
 **Marine Masterclass · Event Platform**
@@ -80,8 +64,7 @@ const nabeel = {
 
 🔗 [azhkadalilorupayanam.vercel.app](https://azhkadalilorupayanam.vercel.app)
 
-</td>
-<td width="50%" valign="top">
+<br/>
 
 ### 🍽️ Fast & Foodious
 **Real-Time Canteen Ordering System**
@@ -95,10 +78,7 @@ const nabeel = {
 
 🔗 [fastfoodius-81742.web.app](https://fastfoodius-81742.web.app)
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<br/>
 
 ### 🛡️ AvengerCore
 **AI Fraud Detection · DevsHouse'25**
@@ -109,8 +89,7 @@ const nabeel = {
 - Transformer model for real-time fraud classification
 - Mobile-first UI with live detection feed
 
-</td>
-<td width="50%" valign="top">
+<br/>
 
 ### 🍱 FeedChain
 **Food Waste → NGO · IDC Nexus'26**
@@ -120,10 +99,6 @@ const nabeel = {
 - **Top 25 / 125 teams** — built in **24 hours**
 - Live donor-NGO matching for leftover food
 - End-to-end functional hackathon build
-
-</td>
-</tr>
-</table>
 
 ---
 
@@ -168,14 +143,36 @@ const nabeel = {
 
 <div align="center">
 
-<img height="172em" src="https://github-readme-stats.vercel.app/api?username=MD-NABEEL-T&show_icons=true&hide_border=true&bg_color=0d1117&title_color=22c55e&icon_color=22c55e&text_color=e5e7eb&ring_color=22c55e&include_all_commits=true&count_private=true"/>
-<img height="172em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MD-NABEEL-T&layout=compact&hide_border=true&bg_color=0d1117&title_color=22c55e&text_color=e5e7eb&langs_count=6&hide=python,powershell,ejs"/>
+<img src="https://github-readme-stats.vercel.app/api?username=MD-NABEEL-T&show_icons=true&hide_border=true&bg_color=0d1117&title_color=22c55e&icon_color=22c55e&text_color=e5e7eb&ring_color=22c55e&include_all_commits=true&count_private=true" width="100%" style="max-width:480px"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MD-NABEEL-T&layout=compact&hide_border=true&bg_color=0d1117&title_color=22c55e&text_color=e5e7eb&langs_count=6&hide=python,powershell,ejs" width="100%" style="max-width:480px"/>
+
+<img src="https://streak-stats.demolab.com?user=MD-NABEEL-T&hide_border=true&background=0d1117&stroke=22c55e&ring=22c55e&fire=4ade80&currStreakLabel=22c55e&sideLabels=e5e7eb&dates=6b7280&currStreakNum=ffffff&sideNums=ffffff" width="100%" style="max-width:480px"/>
 
 </div>
 
+### 📈 Contribution Activity
+
 <div align="center">
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=MD-NABEEL-T&hide_border=true&background=0d1117&stroke=22c55e&ring=22c55e&fire=4ade80&currStreakLabel=22c55e&sideLabels=e5e7eb&dates=6b7280&currStreakNum=ffffff&sideNums=ffffff)](https://git.io/streak-stats)
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=MD-NABEEL-T&bg_color=0d1117&color=22c55e&line=22c55e&point=ffffff&area=true&area_color=065f46&hide_border=true&custom_title=Nabeel's%20Contribution%20Graph" width="100%" style="max-width:700px"/>
+
+</div>
+
+### 🏆 GitHub Trophies
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=MD-NABEEL-T&theme=algolia&no-frame=true&row=2&column=4&margin-w=8&margin-h=8" width="100%" style="max-width:700px"/>
+
+</div>
+
+### 🐍 Contribution Snake
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/platane/platane/output/github-contribution-grid-snake-dark.svg" width="100%" style="max-width:700px" alt="contribution snake animation"/>
+
+<sub>⚙️ Requires a one-time GitHub Action setup — ask if you want the workflow file for this</sub>
 
 </div>
 
@@ -231,6 +228,6 @@ const nabeel = {
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:22c55e,40:065f46,100:0d1117&height=130&section=footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:22c55e,40:065f46,100:0d1117&height=130&section=footer" width="100%"/>
 
 </div>
