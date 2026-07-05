@@ -43,7 +43,7 @@ const nabeel = {
 ```
 
 <div align="center">
-<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="100%" style="max-width:450px" alt="coding" />
+<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="420" alt="coding" />
 
 <sub><b>555 contributions · 49+ repos · always shipping</b></sub>
 </div>
@@ -143,10 +143,10 @@ const nabeel = {
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=MD-NABEEL-T&show_icons=true&hide_border=true&bg_color=0d1117&title_color=22c55e&icon_color=22c55e&text_color=e5e7eb&ring_color=22c55e&include_all_commits=true&count_private=true" width="100%" style="max-width:480px"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MD-NABEEL-T&layout=compact&hide_border=true&bg_color=0d1117&title_color=22c55e&text_color=e5e7eb&langs_count=6&hide=python,powershell,ejs" width="100%" style="max-width:480px"/>
+<img src="https://github-readme-stats.vercel.app/api?username=MD-NABEEL-T&show_icons=true&hide_border=true&bg_color=0d1117&title_color=22c55e&icon_color=22c55e&text_color=e5e7eb&ring_color=22c55e&include_all_commits=true&count_private=true" height="172"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MD-NABEEL-T&layout=compact&hide_border=true&bg_color=0d1117&title_color=22c55e&text_color=e5e7eb&langs_count=6&hide=python,powershell,ejs" height="172"/>
 
-<img src="https://streak-stats.demolab.com?user=MD-NABEEL-T&hide_border=true&background=0d1117&stroke=22c55e&ring=22c55e&fire=4ade80&currStreakLabel=22c55e&sideLabels=e5e7eb&dates=6b7280&currStreakNum=ffffff&sideNums=ffffff" width="100%" style="max-width:480px"/>
+<img src="https://streak-stats.demolab.com?user=MD-NABEEL-T&hide_border=true&background=0d1117&stroke=22c55e&ring=22c55e&fire=4ade80&currStreakLabel=22c55e&sideLabels=e5e7eb&dates=6b7280&currStreakNum=ffffff&sideNums=ffffff" width="480"/>
 
 </div>
 
@@ -154,7 +154,7 @@ const nabeel = {
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=MD-NABEEL-T&bg_color=0d1117&color=22c55e&line=22c55e&point=ffffff&area=true&area_color=065f46&hide_border=true&custom_title=Nabeel's%20Contribution%20Graph" width="100%" style="max-width:700px"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=MD-NABEEL-T&bg_color=0d1117&color=22c55e&line=22c55e&point=ffffff&area=true&area_color=065f46&hide_border=true&custom_title=Nabeel's%20Contribution%20Graph" width="700"/>
 
 </div>
 
@@ -162,7 +162,7 @@ const nabeel = {
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=MD-NABEEL-T&theme=algolia&no-frame=true&row=2&column=4&margin-w=8&margin-h=8" width="100%" style="max-width:700px"/>
+<img src="https://github-profile-trophy.vercel.app/?username=MD-NABEEL-T&theme=algolia&no-frame=true&row=2&column=4&margin-w=8&margin-h=8" width="700"/>
 
 </div>
 
@@ -170,7 +170,7 @@ const nabeel = {
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/platane/platane/output/github-contribution-grid-snake-dark.svg" width="100%" style="max-width:700px" alt="contribution snake animation"/>
+<img src="https://raw.githubusercontent.com/platane/platane/output/github-contribution-grid-snake-dark.svg" width="700" alt="contribution snake animation"/>
 
 <sub>⚙️ Requires a one-time GitHub Action setup — ask if you want the workflow file for this</sub>
 
