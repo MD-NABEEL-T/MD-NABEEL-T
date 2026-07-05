@@ -6,7 +6,7 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=16&duration=2600&pause=800&color=22C55E&center=true&vCenter=true&width=435&lines=⚡+Full-Stack+Developer+%7C+MERN+%7C+Firebase+%7C+Java;🏆+Top+65+%40+DevsHouse'25+—+5000%2B+teams;🥇+Top+25+%40+IDC+Nexus'26+—+FeedChain+in+24hrs;🚀+2+live+production+apps+%7C+15%2B+paying+users;☕+Daily+DSA+grind+%7C+A2Z+%2B+LeetCode+100)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=16&duration=2600&pause=800&color=22C55E&center=true&vCenter=true&width=435&lines=⚡+Full-Stack+Developer+%7C+MERN+%7C+Firebase+%7C+Java;🏆+Top+65+%40+DevsHouse'25+—+5000%2B+teams;🥇+Top+25+%40+IDC+Nexus'26+—+FeedChain+in+24hrs;🚀+2+live+production+apps+%7C+15%2B+paying+users;☕+Daily+DSA+grind+%7C+A2Z+%2B+LeetCode)](https://git.io/typing-svg)
 
 </div>
 
@@ -100,6 +100,8 @@ const nabeel = {
 - Live donor-NGO matching for leftover food
 - End-to-end functional hackathon build
 
+🔗 [github.com/MD-NABEEL-T/FeedChain](https://github.com/MD-NABEEL-T/FeedChain/)
+
 ---
 
 ## 🛠️ Tech Stack
@@ -126,9 +128,13 @@ const nabeel = {
 ![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
+![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white)
 
-**Tools & Deploy**
+**Design & Tools**
 
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 ![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)
