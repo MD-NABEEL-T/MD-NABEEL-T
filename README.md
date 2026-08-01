@@ -164,25 +164,6 @@ const nabeel = {
 
 </div>
 
-### 🏆 GitHub Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=MD-NABEEL-T&theme=algolia&no-frame=true&row=2&column=4&margin-w=8&margin-h=8" width="700"/>
-
-</div>
-
-### 🐍 Contribution Snake
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/platane/platane/output/github-contribution-grid-snake-dark.svg" width="700" alt="contribution snake animation"/>
-
-<sub>⚙️ Requires a one-time GitHub Action setup — ask if you want the workflow file for this</sub>
-
-</div>
-
----
 
 ## 🏆 Hackathons & Wins
 
