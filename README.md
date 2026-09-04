@@ -23,7 +23,7 @@ const nabeel = {
 
   roles: [
     "Full-Stack Developer",
-    "Software Lead @ IARRD",
+    "Ex-Software Lead @ IARRD",
     "Ex-Intern @ Azero Tech"
   ],
 
