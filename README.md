@@ -19,7 +19,7 @@ const nabeel = {
   name     : "Mohammed Nabeel T",
   location : "Ranipet, Tamil Nadu 🇮🇳",
   degree   : "B.E CSE @ CAHCET (2023–2027)",
-  gpa      : 8.3,
+  gpa      : 8.5,
 
   roles: [
     "Full-Stack Developer",
