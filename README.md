@@ -211,7 +211,7 @@ const nabeel = {
 <br/><br/>
 
 > *"Don't stop when you're tired. Stop when you're done."*
-> &nbsp;— David Goggins
+> &nbsp;— David Goggins.
 
 <br/>
 
