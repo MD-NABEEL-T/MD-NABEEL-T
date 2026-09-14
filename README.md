@@ -34,7 +34,6 @@ const nabeel = {
   building : [
     "🏗️  MERN production apps",
     "📚  A2Z DSA in Java — daily",
-    "⚡  LeetCode 100 — active",
     "🌱  Java OOP + Design Patterns"
   ],
 
